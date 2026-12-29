@@ -1129,15 +1129,15 @@
 // @section machine
 
 // The size of the print bed
-#define X_BED_SIZE 300
+#define X_BED_SIZE 280  // 2026-12-29: reachable X travel limited to 280 mm by a mechanical constraint
 #define Y_BED_SIZE 300
 
 // Travel limits (mm) after homing, corresponding to endstop positions.
 #define X_MIN_POS -4
-#define Y_MIN_POS -20
+#define Y_MIN_POS -40  // 2026-12-29: front edge measured at firmware Y20 with Y_MIN_POS -20
 #define Z_MIN_POS 0
-#define X_MAX_POS X_BED_SIZE
-#define Y_MAX_POS Y_BED_SIZE
+#define X_MAX_POS 280  // 2026-12-29: mechanical constraint after printer modifications
+#define Y_MAX_POS 280  // keep the previous physical rear travel until the back edge is remeasured
 #define Z_MAX_POS 400
 
 /**
